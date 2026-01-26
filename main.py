@@ -9,7 +9,7 @@ def main():
         cmap="RdPu",
         scheme="NaturalBreaks",
         legend=False,
-        tiles="https://tiles.jt-keller.city/ct_base/{z}/{x}/{y}",
+        tiles="https://tiles.jt-keller.city/naugatuck_valley/{z}/{x}/{y}",
         attr="Utile",
     )
     m.save("index.html")
